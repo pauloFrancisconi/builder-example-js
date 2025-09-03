@@ -6,7 +6,8 @@
   "type": "module",
   "scripts": {
     "start": "node index.js",
-    "problem": "node problem.js"
+    "problem": "node problem.js",
+    "practiceProblem": "node practiceproblem"
   },
   "author": "Ugioni",
   "license": "MIT"
